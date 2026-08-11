@@ -3,6 +3,6 @@ using namespace std;
 
 int main()
 {
-    cout << "Git Practice\n";
+    cout << "N Queens\n";
     return 0;
 }
